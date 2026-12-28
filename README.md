@@ -13,6 +13,8 @@ a HAL compliant response accoording to the definitions you provide.
 Use nuget to pull [Globalx.Hypermedia.AspNetCore](https://www.nuget.org/packages/Globalx.Hypermedia.AspNetCore/) into 
 your project.
 
+Version 2.0.0 requires .NET 10 or later.
+
 The add the `HalOutputFormatter` to the set of OutputFormatters to your `AddMvc` declaration.
 
 ```c#
@@ -128,4 +130,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
