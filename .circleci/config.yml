@@ -2,7 +2,7 @@ version: 2
 jobs:
   build:
     docker:
-      - image: mcr.microsoft.com/dotnet/core/sdk:2.1
+      - image: mcr.microsoft.com/dotnet/sdk:10.0
     steps:
       - checkout
       - run: find .
@@ -10,7 +10,7 @@ jobs:
       - run: dotnet build src/GlobalX.Hypermedia.AspNetCore.sln
   deploy:
     docker:
-      - image: mcr.microsoft.com/dotnet/core/sdk:2.1
+      - image: mcr.microsoft.com/dotnet/sdk:10.0
     steps:
       - checkout
       - run: find .
